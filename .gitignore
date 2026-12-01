@@ -1,0 +1,23 @@
+# External reference repositories (cloned locally for study, not tracked)
+reference/
+
+# Personal classmate portraits & local memes (ADR-0003: never commit to Git)
+custom_portraits/
+local-portraits/
+
+# .NET / C# build outputs
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+.idea/
+
+# Godot local cache
+.godot/
+
+# Local machine overrides & secrets
+.env
+*.local.props
+Directory.Build.user.props
