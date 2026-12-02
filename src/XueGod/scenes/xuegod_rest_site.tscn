@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://XueGod/images/character/sitting.png" id="1_sit"]
+
+[node name="XueGodRestSite" type="Sprite2D"]
+position = Vector2(0, -180)
+scale = Vector2(0.76, 0.76)
+texture = ExtResource("1_sit")

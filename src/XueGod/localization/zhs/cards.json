@@ -1,0 +1,70 @@
+{
+  "XUEGOD-XUE_GOD_STRIKE.title": "鸟喷",
+  "XUEGOD-XUE_GOD_STRIKE.description": "造成{Damage:diff()}点伤害。",
+
+  "XUEGOD-XUE_GOD_DEFEND.title": "格挡",
+  "XUEGOD-XUE_GOD_DEFEND.description": "获得{Block:diff()}点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_FIERCE.title": "凶恶",
+  "XUEGOD-XUE_GOD_FIERCE.description": "给予{VulnerablePower:diff()}层[gold]易伤[/gold]。",
+
+  "XUEGOD-XUE_GOD_PRESSURE.title": "压力着你",
+  "XUEGOD-XUE_GOD_PRESSURE.description": "[gold]透支[/gold]：获得{Energy:diff()}点[gold]能量[/gold]，获得{PressureGain:diff()}层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_INNER_ROLL.title": "内卷",
+  "XUEGOD-XUE_GOD_INNER_ROLL.description": "造成{Damage:diff()}点伤害。\n若目标本回合意图攻击，获得{PressureGain:diff()}层[gold]压力[/gold]并抽{Cards:diff()}张牌。",
+
+  "XUEGOD-XUE_GOD_BLAME.title": "都怪钿哥",
+  "XUEGOD-XUE_GOD_BLAME.description": "[gold]甩锅[/gold]：对所有敌人造成{Damage:diff()}点伤害。\n移除至多{ClearMax:diff()}层[gold]压力[/gold]，每移除1层给予所有敌人1层[gold]虚弱[/gold]。",
+
+  "XUEGOD-XUE_GOD_DRILL.title": "刷题",
+  "XUEGOD-XUE_GOD_DRILL.description": "造成{Damage:diff()}点伤害。\n若你当前拥有[gold]压力[/gold]，抽{Cards:diff()}张牌。",
+
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.title": "通宵补作业",
+  "XUEGOD-XUE_GOD_CRAM_HOMEWORK.description": "造成{CalculationBase:diff()}点伤害。\n[gold]透支[/gold]：额外造成{ExtraDamage:diff()}点伤害并获得{PressureGain:diff()}层[gold]压力[/gold]。（当前{CalculatedDamage:diff()}点）",
+
+  "XUEGOD-XUE_GOD_WHATEVER.title": "那咋啦",
+  "XUEGOD-XUE_GOD_WHATEVER.description": "[gold]甩锅[/gold]：获得{Block:diff()}点[gold]格挡[/gold]，给予{VulnerablePower:diff()}层[gold]易伤[/gold]。\n若你拥有[gold]压力[/gold]，移除1层并额外获得{ExtraBlock:diff()}点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_UNNOTICED.title": "无人在意",
+  "XUEGOD-XUE_GOD_UNNOTICED.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n抽{Cards:diff()}张牌。",
+
+  "XUEGOD-XUE_GOD_SLACK_OFF.title": "摸鱼",
+  "XUEGOD-XUE_GOD_SLACK_OFF.description": "[gold]甩锅[/gold]：获得{Block:diff()}点[gold]格挡[/gold]。\n移除至多{ClearMax:diff()}层[gold]压力[/gold]，每移除1层额外获得{BonusBlock:diff()}点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.title": "咖啡续命",
+  "XUEGOD-XUE_GOD_COFFEE_BOOST.description": "[gold]透支[/gold]：抽{Cards:diff()}张牌，获得{PressureGain:diff()}层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_FEAST.title": "狂宴",
+  "XUEGOD-XUE_GOD_FEAST.description": "造成{Damage:diff()}点伤害。\n[gold]斩杀[/gold]非爪牙敌人时获得{MaxHpGain:diff()}点最大生命，否则回复{Heal:diff()}点生命。",
+
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.title": "高压反击",
+  "XUEGOD-XUE_GOD_HIGH_PRESSURE_STRIKE.description": "造成{CalculationBase:diff()}点伤害，你每有1层[gold]压力[/gold]额外造成{ExtraDamage:diff()}点伤害。（当前{CalculatedDamage:diff()}点）",
+
+  "XUEGOD-XUE_GOD_BLAME_STORM.title": "甩锅大会",
+  "XUEGOD-XUE_GOD_BLAME_STORM.description": "[gold]甩锅[/gold]：移除所有[gold]压力[/gold]。\n每移除1层，抽1张牌并对随机敌人造成{StormDamage:diff()}点伤害。",
+
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.title": "熬夜冲刺",
+  "XUEGOD-XUE_GOD_ALL_NIGHTER.description": "[gold]透支[/gold]：本回合你的下一张攻击牌伤害翻倍，获得{PressureGain:diff()}层[gold]压力[/gold]。",
+
+  "XUEGOD-XUE_GOD_GRIND.title": "卷狗",
+  "XUEGOD-XUE_GOD_GRIND.description": "每回合开始时随机：抽1张牌，或获得1点[gold]能量[/gold]。",
+
+  "XUEGOD-XUE_GOD_STEADY_NERVES.title": "稳如老狗",
+  "XUEGOD-XUE_GOD_STEADY_NERVES.description": "每当你获得或失去[gold]压力[/gold]时，获得{SteadyNervesPower:diff()}点[gold]格挡[/gold]。",
+
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.title": "高考终局",
+  "XUEGOD-XUE_GOD_GAOKAO_FINISHER.description": "[gold]甩锅[/gold]：移除所有[gold]压力[/gold]，对所有敌人造成{CalculationBase:diff()}点伤害（每移除1层额外+{ExtraDamage:diff()}，当前{CalculatedDamage:diff()}）。\n若移除了至少3层，获得{Energy:diff()}点[gold]能量[/gold]。",
+
+  "XUEGOD-XUE_GOD_BIRD_BABY.title": "小鸟，宝贝",
+  "XUEGOD-XUE_GOD_BIRD_BABY.description": "给予所有敌人{WeakPower:diff()}层[gold]虚弱[/gold]。\n下回合因[gold]压力[/gold]失去的[gold]能量[/gold]减少{PressureExemptPower:diff()}点。",
+
+  "XUEGOD-XUE_GOD_FORM.title": "学神形态",
+  "XUEGOD-XUE_GOD_FORM.description": "[gold]压力[/gold]不再扣除你的[gold]能量[/gold]。\n每回合开始时获得2层[gold]压力[/gold]（至多增至上限-1，不会因此[gold]破防[/gold]）。",
+
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.title": "抗压之王",
+  "XUEGOD-XUE_GOD_PRESSURE_MASTER.description": "你的[gold]压力[/gold]上限提高{PressureMasterPower:diff()}点。\n回合结束时，你每有1层[gold]压力[/gold]获得{PressureMasterPower:diff()}点[gold]格挡[/gold]。",
+
+  "XUEGOD-DAYDREAM.title": "走神",
+  "XUEGOD-DAYDREAM.description": "回合结束时若仍在手中，失去{HpLoss:diff()}点生命。"
+}

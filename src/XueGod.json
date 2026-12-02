@@ -1,0 +1,17 @@
+{
+  "id": "XueGod",
+  "name": "学神 (XueGod)",
+  "author": "Frisk239",
+  "description": "中国高中主题自定义角色「学神」，围绕压力透支、抗压内卷与甩锅摆烂三大流派打造。",
+  "version": "0.1.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.0"
+    }
+  ]
+}

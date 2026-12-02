@@ -1,0 +1,33 @@
+{
+  "XUEGOD-PRESSURE_POWER.title": "压力",
+  "XUEGOD-PRESSURE_POWER.description": "下回合能量重置后，按层数扣除[gold]能量[/gold]并结转余债。达到上限（默认6）时触发[gold]破防[/gold]。",
+  "XUEGOD-PRESSURE_POWER.smartDescription": "当前拥有[blue]{Amount}[/blue]层[gold]压力[/gold]。下回合能量重置后将扣除等额[gold]能量[/gold]并结转余债；达到上限将触发[gold]破防[/gold]。",
+
+  "XUEGOD-MELTDOWN_POWER.title": "破防",
+  "XUEGOD-MELTDOWN_POWER.description": "本回合无法再触发[gold]透支[/gold]收益。回合结束时解除。",
+  "XUEGOD-MELTDOWN_POWER.smartDescription": "本回合无法再触发[gold]透支[/gold]收益。回合结束时解除。",
+
+  "XUEGOD-PRESSURE_EXEMPT_POWER.title": "免压",
+  "XUEGOD-PRESSURE_EXEMPT_POWER.description": "下回合因[gold]压力[/gold]失去的[gold]能量[/gold]减少[blue]X[/blue]点。",
+  "XUEGOD-PRESSURE_EXEMPT_POWER.smartDescription": "下回合因[gold]压力[/gold]失去的[gold]能量[/gold]减少[blue]{Amount}[/blue]点。",
+
+  "XUEGOD-STEADY_NERVES_POWER.title": "稳如老狗",
+  "XUEGOD-STEADY_NERVES_POWER.description": "每当你获得或失去[gold]压力[/gold]时，获得[blue]X[/blue]点[gold]格挡[/gold]。",
+  "XUEGOD-STEADY_NERVES_POWER.smartDescription": "每当你获得或失去[gold]压力[/gold]时，获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
+
+  "XUEGOD-GRIND_POWER.title": "卷狗",
+  "XUEGOD-GRIND_POWER.description": "每回合开始时触发[blue]X[/blue]次：随机抽1张牌或获得1点[gold]能量[/gold]。",
+  "XUEGOD-GRIND_POWER.smartDescription": "每回合开始时触发[blue]{Amount}[/blue]次：随机抽1张牌或获得1点[gold]能量[/gold]。",
+
+  "XUEGOD-XUE_GOD_FORM_POWER.title": "学神形态",
+  "XUEGOD-XUE_GOD_FORM_POWER.description": "[gold]压力[/gold]不再扣除你的[gold]能量[/gold]。每回合开始时获得[blue]2×X[/blue]层[gold]压力[/gold]（不会因此触发[gold]破防[/gold]）。",
+  "XUEGOD-XUE_GOD_FORM_POWER.smartDescription": "[gold]压力[/gold]不再扣除你的[gold]能量[/gold]。每回合开始时获得[blue]{Amount}[/blue]×2层[gold]压力[/gold]（至多增至上限-1）。",
+
+  "XUEGOD-PRESSURE_MASTER_POWER.title": "抗压之王",
+  "XUEGOD-PRESSURE_MASTER_POWER.description": "[gold]压力[/gold]上限提高[blue]X[/blue]点；回合结束时每有1层[gold]压力[/gold]获得[blue]X[/blue]点[gold]格挡[/gold]。",
+  "XUEGOD-PRESSURE_MASTER_POWER.smartDescription": "[gold]压力[/gold]上限提高[blue]{Amount}[/blue]点；回合结束时每有1层[gold]压力[/gold]获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
+
+  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.title": "爆肝蓄力",
+  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.description": "本回合你的下[blue]X[/blue]张攻击牌伤害翻倍。",
+  "XUEGOD-DOUBLE_NEXT_ATTACK_POWER.smartDescription": "本回合你的下[blue]{Amount}[/blue]张攻击牌伤害翻倍。"
+}

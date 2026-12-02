@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://XueGod/images/character/combat.png" id="1_combat"]
+
+[node name="XueGodMerchant" type="Node2D"]
+
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(0, -145)
+scale = Vector2(0.92, 0.92)
+texture = ExtResource("1_combat")
